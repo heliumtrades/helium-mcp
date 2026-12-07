@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.heliumtrades/helium",
+  "name": "io.github.heliumtrades/helium-mcp",
   "title": "Helium Trades",
-  "description": "Options research for AI assistants. Prices a contract from ticker, strike, expiration and call or put, returns the odds it expires in the money, ranks short-volatility and long-volatility trades across about 5,000 assets, and returns news coverage with per-source bias scores.",
+  "description": "Price options and get the odds they expire in the money. Rank vol trades, read news bias.",
   "version": "1.27.0",
   "websiteUrl": "https://heliumtrades.com/mcp-page/",
   "remotes": [
@@ -10,5 +10,9 @@
       "type": "streamable-http",
       "url": "https://heliumtrades.com/mcp"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/heliumtrades/helium-mcp",
+    "source": "github"
+  }
 }
